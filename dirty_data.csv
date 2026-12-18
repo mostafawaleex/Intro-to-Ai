@@ -1,0 +1,573 @@
+price,area,bedrooms,bathrooms,stories,mainroad,guestroom,basement,hotwaterheating,airconditioning,parking,prefarea,furnishingstatus
+25200000 sqm,30000.0,2.0,1.0,2.0,,NO  ,,NO  ,NO  ,0.0,NO  ,FURNISHED  
+67900000 sqm,40000.0,3.0,2.0,2.0,YES  ,NO  ,YES  ,NO  ,YES  ,0.0,YES  ,SEMI-FURNISHED  
+58100000 sqm,58280.0,4.0,1.0,4.0,YES  ,YES  ,NO  ,NO  ,NO  ,0.0,NO  ,SEMI-FURNISHED  
+34930000 sqm,49000.0,3.0,1.0,2.0,NO  ,NO  ,NO  ,NO  ,NO  ,0.0,NO  ,UNFURNISHED  
+17500000 sqm,29100.0,3.0,1.0,1.0,NO  ,NO  ,NO  ,NO  ,NO  ,0.0,NO  ,FURNISHED  
+40600000 sqm,43200.0,3.0,1.0,2.0,YES  ,NO  ,NO  ,,NO  ,,YES  ,FURNISHED  
+50750000 sqm,57200.0,2.0,1.0,2.0,YES  ,NO  ,NO  ,NO  ,YES  ,0.0,,UNFURNISHED  
+84000000 sqm,,4.0,2.0,2.0,YES  ,NO  ,YES  ,NO  ,,1.0,YES  ,SEMI-FURNISHED  
+66150000 sqm,40000.0,3.0,2.0,,YES  ,NO  ,YES  ,NO  ,YES  ,1.0,NO  ,SEMI-FURNISHED  
+41300000 sqm,46320.0,4.0,1.0,2.0,YES  ,NO  ,NO  ,NO  ,YES  ,0.0,NO  ,SEMI-FURNISHED  
+30800000 sqm,45000.0,2.0,1.0,2.0,,NO  ,NO  ,YES  ,NO  ,1.0,NO  ,SEMI-FURNISHED  
+4305000 sqm,10360.0,2.0,1.0,1.0,YES  ,NO  ,NO  ,NO  ,NO  ,1.0,YES  ,
+2100000 sqm,3000.0,4.0,1.0,2.0,,NO  ,NO  ,NO  ,NO  ,0.0,NO  ,UNFURNISHED  
+2485000 sqm,4400.0,3.0,1.0,2.0,YES  ,NO  ,NO  ,NO  ,NO  ,0.0,NO  ,UNFURNISHED  
+2240000 sqm,1950.0,3.0,1.0,1.0,NO  ,NO  ,NO  ,YES  ,NO  ,0.0,NO  ,UNFURNISHED  
+6580000 sqm,,,2.0,4.0,YES  ,NO  ,NO  ,NO  ,YES  ,0.0,NO  ,SEMI-FURNISHED  
+4130000 sqm,5985.0,3.0,1.0,1.0,YES  ,NO  ,YES  ,NO  ,NO  ,0.0,NO  ,SEMI-FURNISHED  
+5383000 sqm,6450.0,3.0,2.0,1.0,YES  ,YES  ,YES  ,YES  ,NO  ,0.0,NO  ,UNFURNISHED  
+6230000 sqm,5500.0,3.0,1.0,3.0,YES  ,NO  ,NO  ,NO  ,NO  ,1.0,YES  ,
+3920000 sqm,,2.0,1.0,,YES  ,NO  ,YES  ,NO  ,YES  ,2.0,NO  ,
+6685000 sqm,6600.0,2.0,2.0,4.0,YES  ,NO  ,YES  ,NO  ,NO  ,,YES  ,FURNISHED  
+4200000 sqm,5500.0,3.0,1.0,2.0,,NO  ,NO  ,NO  ,YES  ,0.0,NO  ,UNFURNISHED  
+3500000 sqm,3512.0,,1.0,1.0,YES  ,NO  ,NO  ,NO  ,NO  ,1.0,YES  ,UNFURNISHED  
+4473000 sqm,3510.0,3.0,1.0,2.0,YES  ,,NO  ,NO  ,NO  ,0.0,NO  ,SEMI-FURNISHED  
+2275000 sqm,3970.0,3.0,1.0,2.0,YES  ,NO  ,YES  ,NO  ,NO  ,0.0,NO  ,
+6650000 sqm,6420.0,3.0,2.0,,YES  ,NO  ,NO  ,NO  ,YES  ,0.0,YES  ,FURNISHED  
+4550000 sqm,,3.0,1.0,2.0,YES  ,YES  ,YES  ,NO  ,NO  ,0.0,YES  ,SEMI-FURNISHED  
+3360000 sqm,,3.0,1.0,2.0,,NO  ,YES  ,NO  ,NO  ,0.0,NO  ,SEMI-FURNISHED  
+4613000 sqm,4510.0,4.0,2.0,2.0,,NO  ,YES  ,NO  ,NO  ,0.0,NO  ,SEMI-FURNISHED  
+6720000 sqm,,3.0,1.0,4.0,YES  ,NO  ,NO  ,NO  ,YES  ,0.0,YES  ,UNFURNISHED  
+4200000 sqm,7000.0,3.0,1.0,1.0,YES  ,,NO  ,NO  ,NO  ,3.0,NO  ,FURNISHED  
+12250000 sqm,9960.0,3.0,2.0,2.0,,NO  ,YES  ,NO  ,NO  ,2.0,YES  ,SEMI-FURNISHED  
+3290000 sqm,3180.0,4.0,1.0,2.0,,NO  ,YES  ,NO  ,YES  ,0.0,NO  ,UNFURNISHED  
+2100000 sqm,3360.0,2.0,1.0,1.0,YES  ,NO  ,NO  ,NO  ,NO  ,1.0,,UNFURNISHED  
+4620000 sqm,3880.0,3.0,2.0,2.0,YES  ,NO  ,YES  ,NO  ,NO  ,2.0,NO  ,SEMI-FURNISHED  
+7350000 sqm,6000.0,3.0,1.0,2.0,YES  ,,NO  ,NO  ,YES  ,1.0,NO  ,UNFURNISHED  
+9800000 sqm,,3.0,,2.0,YES  ,NO  ,YES  ,NO  ,YES  ,2.0,YES  ,FURNISHED  
+5040000 sqm,6600.0,3.0,1.0,1.0,YES  ,YES  ,YES  ,NO  ,NO  ,0.0,YES  ,FURNISHED  
+10150000 sqm,,4.0,3.0,4.0,YES  ,NO  ,NO  ,NO  ,YES  ,2.0,YES  ,SEMI-FURNISHED  
+6440000 sqm,5000.0,3.0,1.0,,YES  ,NO  ,NO  ,NO  ,YES  ,0.0,NO  ,SEMI-FURNISHED  
+6195000 sqm,5500.0,3.0,,1.0,YES  ,,YES  ,NO  ,NO  ,2.0,YES  ,FURNISHED  
+3150000 sqm,1650.0,3.0,1.0,2.0,NO  ,,YES  ,NO  ,NO  ,0.0,NO  ,UNFURNISHED  
+3675000 sqm,5640.0,2.0,1.0,1.0,NO  ,NO  ,NO  ,NO  ,NO  ,0.0,NO  ,SEMI-FURNISHED  
+4970000 sqm,4410.0,4.0,3.0,2.0,YES  ,NO  ,YES  ,,NO  ,2.0,NO  ,SEMI-FURNISHED  
+5425000 sqm,6825.0,3.0,1.0,,YES  ,YES  ,YES  ,,YES  ,0.0,YES  ,SEMI-FURNISHED  
+6090000 sqm,,4.0,2.0,2.0,YES  ,YES  ,NO  ,YES  ,NO  ,1.0,NO  ,SEMI-FURNISHED  
+4277000 sqm,3400.0,3.0,1.0,2.0,YES  ,NO  ,YES  ,NO  ,NO  ,2.0,YES  ,SEMI-FURNISHED  
+2660000 sqm,3630.0,3.0,3.0,2.0,NO  ,YES  ,NO  ,NO  ,NO  ,0.0,NO  ,UNFURNISHED  
+5285000 sqm,4600.0,2.0,2.0,1.0,YES  ,NO  ,NO  ,NO  ,YES  ,2.0,NO  ,SEMI-FURNISHED  
+3010000 sqm,2835.0,,1.0,1.0,YES  ,NO  ,NO  ,,NO  ,0.0,NO  ,SEMI-FURNISHED  
+3920000 sqm,7260.0,3.0,2.0,1.0,YES  ,YES  ,YES  ,NO  ,NO  ,3.0,NO  ,FURNISHED  
+8400000 sqm,7475.0,3.0,2.0,4.0,YES  ,NO  ,NO  ,NO  ,YES  ,2.0,NO  ,UNFURNISHED  
+5530000 sqm,6100.0,3.0,2.0,1.0,YES  ,NO  ,YES  ,NO  ,NO  ,2.0,YES  ,FURNISHED  
+5600000 sqm,,3.0,1.0,3.0,YES  ,NO  ,NO  ,NO  ,NO  ,0.0,YES  ,SEMI-FURNISHED  
+4473000 sqm,6360.0,2.0,,1.0,YES  ,NO  ,YES  ,NO  ,YES  ,1.0,NO  ,FURNISHED  
+3500000 sqm,3120.0,3.0,1.0,2.0,YES  ,NO  ,,NO  ,NO  ,1.0,NO  ,UNFURNISHED  
+4620000 sqm,5680.0,3.0,1.0,2.0,YES  ,YES  ,NO  ,NO  ,YES  ,1.0,NO  ,SEMI-FURNISHED  
+6615000,10500.0,3.0,2.0,1.0,YES  ,NO  ,YES  ,NO  ,YES  ,1.0,YES  ,FURNISHED  
+7910000,6000.0,4.0,2.0,4.0,YES  ,NO  ,NO  ,NO  ,YES  ,1.0,NO  ,SEMI-FURNISHED  
+4319000,4032.0,2.0,1.0,1.0,YES  ,NO  ,YES  ,NO  ,NO  ,0.0,NO  ,FURNISHED  
+6650000,6000.0,3.0,2.0,,YES  ,YES  ,NO  ,NO  ,YES  ,0.0,NO  ,FURNISHED  
+12250000,9960.0,3.0,2.0,2.0,,NO  ,YES  ,NO  ,NO  ,2.0,YES  ,SEMI-FURNISHED  
+1890000,3649.0,2.0,1.0,1.0,YES  ,,,NO  ,NO  ,0.0,NO  ,
+1855000,2990.0,2.0,1.0,1.0,,NO  ,,NO  ,NO  ,,NO  ,
+4900000,5400.0,4.0,1.0,2.0,YES  ,NO  ,NO  ,NO  ,,0.0,NO  ,SEMI-FURNISHED  
+2450000,7700.0,2.0,1.0,1.0,YES  ,NO  ,NO  ,,NO  ,0.0,NO  ,UNFURNISHED  
+5950000,6420.0,3.0,1.0,1.0,YES  ,NO  ,,NO  ,YES  ,0.0,YES  ,FURNISHED  
+6650000,5700.0,3.0,,1.0,YES  ,YES  ,YES  ,NO  ,YES  ,2.0,YES  ,FURNISHED  
+4830000,4815.0,2.0,1.0,1.0,YES  ,NO  ,,NO  ,YES  ,0.0,,SEMI-FURNISHED  
+4480000,8250.0,3.0,1.0,1.0,YES  ,NO  ,NO  ,NO  ,NO  ,0.0,NO  ,FURNISHED  
+3920000,,4.0,,2.0,YES  ,,YES  ,NO  ,NO  ,0.0,NO  ,SEMI-FURNISHED  
+9681000,6000.0,4.0,3.0,2.0,YES  ,YES  ,YES  ,YES  ,NO  ,2.0,NO  ,SEMI-FURNISHED  
+3500000,5880.0,2.0,1.0,1.0,YES  ,NO  ,NO  ,NO  ,NO  ,0.0,NO  ,UNFURNISHED  
+3325000,4775.0,,1.0,,,NO  ,NO  ,NO  ,NO  ,0.0,NO  ,UNFURNISHED  
+4193000,3450.0,,1.0,,YES  ,NO  ,NO  ,NO  ,NO  ,1.0,NO  ,SEMI-FURNISHED  
+3290000,6060.0,,1.0,1.0,YES  ,,YES  ,NO  ,,0.0,NO  ,FURNISHED  
+4382000,4950.0,4.0,1.0,,,NO  ,NO  ,NO  ,YES  ,,NO  ,SEMI-FURNISHED  
+3920000,,2.0,1.0,,YES  ,NO  ,NO  ,YES  ,NO  ,1.0,,
+5600000,,3.0,1.0,,YES  ,NO  ,NO  ,NO  ,NO  ,0.0,NO  ,FURNISHED  
+3535000,3850.0,3.0,1.0,1.0,YES  ,NO  ,NO  ,NO  ,NO  ,2.0,NO  ,UNFURNISHED  
+5810000,5200.0,3.0,1.0,3.0,YES  ,,NO  ,NO  ,YES  ,0.0,NO  ,SEMI-FURNISHED  
+5110000,3000.0,3.0,2.0,2.0,YES  ,YES  ,YES  ,NO  ,NO  ,0.0,NO  ,FURNISHED  
+6510000,6670.0,3.0,1.0,3.0,YES  ,NO  ,YES  ,NO  ,NO  ,0.0,YES  ,UNFURNISHED  
+4690000,4320.0,3.0,1.0,,YES  ,NO  ,NO  ,NO  ,NO  ,0.0,YES  ,SEMI-FURNISHED  
+4900000,,3.0,1.0,3.0,YES  ,NO  ,NO  ,NO  ,NO  ,0.0,NO  ,SEMI-FURNISHED  
+2870000,,2.0,,1.0,YES  ,NO  ,NO  ,NO  ,NO  ,0.0,NO  ,SEMI-FURNISHED  
+9800000,5750.0,3.0,2.0,4.0,yes,yes,no,no,yes,1.0,yes,unfurnished
+2485000,,3.0,,2.0,no,no,no,no,no,0.0,no,semi-furnished
+4340000,1905.0,5.0,1.0,2.0,no,no,yes,no,no,0.0,no,semi-furnished
+2520000,3180.0,3.0,1.0,1.0,no,no,no,,no,0.0,no,unfurnished
+6510000,3760.0,3.0,1.0,2.0,yes,no,no,yes,no,2.0,no,semi-furnished
+4270000,7770.0,2.0,1.0,1.0,yes,,no,,no,1.0,no,furnished
+3850000,5300.0,5.0,2.0,2.0,yes,no,no,,no,0.0,no,semi-furnished
+3003000,8050.0,2.0,1.0,1.0,,no,,no,no,0.0,no,unfurnished
+3885000,3780.0,2.0,1.0,2.0,yes,yes,yes,no,no,0.0,no,semi-furnished
+6090000,6600.0,3.0,1.0,1.0,yes,yes,yes,,no,2.0,yes,semi-furnished
+5250000,3800.0,3.0,,2.0,yes,,yes,no,no,1.0,,unfurnished
+4900000,4770.0,3.0,1.0,1.0,yes,yes,yes,no,no,0.0,no,
+4900000,6720.0,3.0,1.0,1.0,yes,no,no,no,no,0.0,no,unfurnished
+5530000,3300.0,3.0,3.0,,yes,no,,no,no,0.0,no,semi-furnished
+3255000,4500.0,,1.0,1.0,no,no,no,no,no,0.0,no,semi-furnished
+5740000,5800.0,3.0,2.0,4.0,yes,no,no,no,yes,0.0,no,unfurnished
+6650000,,3.0,2.0,3.0,yes,no,no,no,yes,0.0,yes,furnished
+3395000,4785.0,3.0,1.0,2.0,yes,yes,yes,no,yes,1.0,no,
+3220000,2684.0,2.0,1.0,1.0,yes,no,no,no,yes,1.0,no,unfurnished
+3990000,4500.0,3.0,2.0,2.0,no,no,yes,no,yes,0.0,no,semi-furnished
+3010000,3240.0,3.0,1.0,2.0,yes,no,no,no,no,2.0,no,semi-furnished
+5250000,8520.0,3.0,1.0,1.0,yes,no,no,no,yes,2.0,no,furnished
+1767150,2400.0,3.0,1.0,1.0,no,no,no,no,no,0.0,no,semi-furnished
+4907000,4200.0,3.0,,2.0,yes,no,no,no,no,1.0,no,furnished
+6650000,4260.0,4.0,2.0,2.0,yes,no,no,yes,no,0.0,,semi-furnished
+4515000,3510.0,3.0,1.0,3.0,yes,,no,no,no,0.0,no,semi-furnished
+2275000,3970.0,3.0,1.0,2.0,yes,no,yes,no,no,0.0,no,
+2380000,2475.0,3.0,1.0,2.0,yes,no,no,no,no,0.0,no,furnished
+6860000,,3.0,1.0,1.0,yes,no,no,no,yes,1.0,no,furnished
+5145000,3410.0,3.0,1.0,2.0,no,no,no,no,yes,,no,semi-furnished
+7035000,6360.0,4.0,2.0,3.0,yes,no,no,no,yes,2.0,yes,furnished
+5495000,7980.0,3.0,1.0,1.0,yes,,no,no,no,2.0,no,
+7140000,6000.0,3.0,2.0,,yes,yes,no,no,no,1.0,no,semi-furnished
+9100000,6000.0,4.0,1.0,,yes,no,,no,no,2.0,no,semi-furnished
+3710000,3584.0,2.0,1.0,,yes,no,no,yes,no,0.0,no,semi-furnished
+5740000,4640.0,4.0,1.0,2.0,yes,no,no,no,no,1.0,no,semi-furnished
+2870000,3630.0,,1.0,1.0,yes,no,no,no,no,0.0,no,unfurnished
+3290000,3792.0,4.0,1.0,2.0,yes,no,no,no,no,,no,semi-furnished
+6475000,7410.0,3.0,1.0,1.0,yes,yes,yes,no,yes,2.0,yes,unfurnished
+3118850,,3.0,1.0,1.0,yes,no,,no,no,0.0,yes,semi-furnished
+5950000,3700.0,4.0,1.0,,,yes,no,no,yes,0.0,no,furnished
+3780000,4820.0,3.0,1.0,2.0,yes,no,no,no,no,0.0,no,semi-furnished
+3640000,4280.0,2.0,1.0,1.0,yes,no,no,no,yes,2.0,no,semi-furnished
+8190000,5960.0,3.0,3.0,2.0,yes,yes,yes,no,,1.0,no,unfurnished
+13300000,7420.0,4.0,2.0,3.0,yes,no,no,no,,2.0,yes,furnished
+6720000,,3.0,1.0,4.0,yes,no,no,no,yes,0.0,yes,unfurnished
+4200000,2145.0,3.0,1.0,3.0,yes,no,no,no,no,1.0,yes,unfurnished
+2233000,5300.0,3.0,,1.0,no,no,no,no,,0.0,,
+4900000,4646.0,3.0,,2.0,yes,yes,yes,no,no,2.0,no,semi-furnished
+8645000,8050.0,3.0,1.0,1.0,yes,yes,yes,no,yes,1.0,,furnished
+3500000,12944.0,3.0,,1.0,yes,no,no,no,no,0.0,no,unfurnished
+4543000,4100.0,2.0,,1.0,yes,yes,,no,no,0.0,no,semi-furnished
+6440000,8580.0,5.0,3.0,2.0,yes,no,no,no,no,,no,furnished
+3395000,3450.0,3.0,1.0,1.0,yes,no,yes,no,,2.0,no,unfurnished
+5215000,7200.0,3.0,1.0,2.0,yes,yes,yes,no,no,1.0,yes,furnished
+8890000,4600.0,,2.0,2.0,yes,yes,no,no,yes,2.0,no,furnished
+4403000,2880.0,3.0,1.0,2.0,yes,no,no,no,no,0.0,yes,semi-furnished
+4200000,,3.0,1.0,2.0,yes,no,yes,no,yes,0.0,no,unfurnished
+5600000,4700.0,4.0,1.0,2.0,yes,yes,yes,,yes,1.0,no,furnished
+2450000,,3.0,1.0,2.0,yes,no,yes,no,no,0.0,no,
+4550000,5360.0,3.0,1.0,2.0,yes,no,no,no,no,2.0,yes,unfurnished
+2835000,4350.0,3.0,1.0,2.0,no,no,no,yes,no,1.0,no,unfurnished
+2100000,2400.0,3.0,1.0,2.0,yes,no,no,no,no,,,unfurnished
+5110000,3000.0,3.0,1.0,2.0,,no,yes,no,no,,,unfurnished
+3703000,5450.0,2.0,1.0,1.0,yes,no,no,no,,0.0,,
+7350000,6000.0,,2.0,2.0,yes,yes,no,,yes,1.0,no,semi-furnished
+4060000,3000.0,4.0,1.0,3.0,yes,no,yes,no,yes,2.0,no,semi-furnished
+7525000,6000.0,3.0,2.0,4.0,yes,no,no,no,yes,,no,furnished
+6300000,7200.0,3.0,2.0,1.0,yes,,yes,no,yes,3.0,no,semi-furnished
+3640000,5960.0,3.0,,,yes,yes,yes,no,no,0.0,no,unfurnished
+6107500,3240.0,4.0,1.0,,yes,no,no,no,no,1.0,no,semi-furnished
+4550000,8400.0,4.0,1.0,4.0,yes,no,no,no,no,3.0,no,unfurnished
+3080000,3090.0,2.0,1.0,1.0,yes,yes,yes,no,no,0.0,no,
+3220000,4370.0,3.0,1.0,2.0,yes,no,no,no,,,no,unfurnished
+3500000,7350.0,2.0,1.0,1.0,yes,no,no,no,no,1.0,no,semi-furnished
+4900000,12900.0,3.0,1.0,1.0,yes,no,no,no,no,2.0,no,furnished
+3500000,7424.0,3.0,,1.0,no,no,,no,no,0.0,,unfurnished
+3430000,2145.0,3.0,1.0,,yes,no,no,no,no,0.0,yes,furnished
+3710000,6020.0,3.0,1.0,1.0,yes,no,no,no,,0.0,no,semi-furnished
+2380000,2787.0,4.0,2.0,2.0,,no,no,no,no,0.0,no,furnished
+3290000,3480.0,4.0,1.0,2.0,no,no,no,no,no,1.0,no,semi-furnished
+6790000,12090.0,4.0,,2.0,yes,no,no,no,no,2.0,yes,furnished
+4480000,5885.0,2.0,1.0,1.0,yes,no,no,no,yes,1.0,no,unfurnished
+5243000,6050.0,,1.0,1.0,,,yes,no,no,0.0,yes,
+3500000,3640.0,2.0,1.0,1.0,yes,no,no,no,,,no,semi-furnished
+3360000,4750.0,2.0,1.0,1.0,,no,no,,no,0.0,no,unfurnished
+5600000,6600.0,4.0,2.0,1.0,,no,,,no,0.0,yes,semi-furnished
+5950000,6525.0,3.0,2.0,4.0,yes,no,no,no,no,1.0,no,furnished
+3325000,4040.0,2.0,1.0,1.0,yes,no,no,no,no,1.0,no,unfurnished
+4970000,7686.0,3.0,1.0,1.0,yes,yes,yes,yes,no,0.0,,semi-furnished
+4410000,4900.0,2.0,1.0,2.0,yes,no,yes,no,no,0.0,no,semi-furnished
+3150000,4095.0,2.0,1.0,1.0,yes,no,no,no,no,2.0,no,
+3150000,3069.0,2.0,1.0,1.0,yes,no,no,no,no,1.0,no,
+3360000,4120.0,2.0,1.0,2.0,yes,no,no,no,,0.0,no,unfurnished
+3920000,3000.0,,1.0,2.0,yes,,no,no,no,,no,semi-furnished
+2310000,3180.0,2.0,1.0,1.0,yes,no,no,,no,0.0,,unfurnished
+2660000,2000.0,2.0,1.0,2.0,yes,,no,no,no,0.0,no,semi-furnished
+6020000,6800.0,2.0,1.0,1.0,,yes,,no,no,2.0,no,furnished
+5652500,6660.0,4.0,2.0,2.0,yes,yes,yes,no,no,1.0,yes,semi-furnished
+2660000,,2.0,1.0,1.0,,no,no,no,no,0.0,,unfurnished
+10150000,16200.0,5.0,3.0,2.0,yes,,no,no,no,0.0,no,unfurnished
+2940000,3150.0,3.0,1.0,2.0,no,no,no,no,no,0.0,no,unfurnished
+8855000,6420.0,3.0,2.0,2.0,yes,no,no,no,yes,,yes,semi-furnished
+5250000,8400.0,3.0,1.0,2.0,yes,yes,yes,no,yes,2.0,yes,unfurnished
+3423000,4040.0,2.0,1.0,1.0,yes,,no,no,no,0.0,no,unfurnished
+7343000,11440.0,4.0,1.0,2.0,yes,no,yes,no,no,1.0,yes,semi-furnished
+4340000,6450.0,4.0,1.0,2.0,yes,no,no,,no,0.0,no,semi-furnished
+3500000,3650.0,3.0,1.0,,yes,no,no,no,no,,no,unfurnished
+2450000,3240.0,2.0,,1.0,no,yes,no,no,no,1.0,no,unfurnished
+3920000,8080.0,3.0,,1.0,,no,no,,yes,2.0,no,semi-furnished
+4270000,4500.0,2.0,1.0,1.0,yes,no,no,,yes,2.0,no,furnished
+7420000,7440.0,3.0,2.0,1.0,yes,yes,yes,no,yes,0.0,yes,semi-furnished
+3010000,4600.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,furnished
+8540000,6540.0,4.0,2.0,2.0,yes,yes,,no,yes,2.0,yes,furnished
+3465000,3060.0,3.0,1.0,1.0,yes,no,no,no,no,0.0,no,unfurnished
+4060000,5900.0,4.0,2.0,2.0,no,no,yes,no,,1.0,no,unfurnished
+2653000,4000.0,3.0,1.0,2.0,,no,no,no,yes,0.0,no,unfurnished
+7700000,,3.0,2.0,4.0,yes,no,no,no,yes,2.0,no,unfurnished
+3605000,4500.0,,1.0,1.0,yes,no,no,no,no,0.0,no,
+4690000,3630.0,3.0,1.0,2.0,yes,no,no,no,no,,no,semi-furnished
+4060000,5900.0,4.0,2.0,2.0,no,no,yes,no,,1.0,no,unfurnished
+2730000,4000.0,3.0,1.0,2.0,yes,no,no,no,no,1.0,no,unfurnished
+3815000,3150.0,2.0,2.0,1.0,,no,yes,no,no,0.0,no,semi-furnished
+5530000,3650.0,3.0,2.0,2.0,yes,no,no,no,no,2.0,,semi-furnished
+5880000,7160.0,3.0,1.0,1.0,yes,no,yes,no,,2.0,yes,unfurnished
+4270000,6360.0,2.0,1.0,2.0,yes,no,no,no,no,0.0,no,unfurnished
+3710000,4040.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,semi-furnished
+3430000,4000.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,,unfurnished
+5250000,3800.0,3.0,,2.0,yes,,yes,no,no,1.0,,unfurnished
+8400000,7000.0,3.0,1.0,4.0,yes,no,no,no,yes,2.0,no,semi-furnished
+6083000,9620.0,3.0,1.0,1.0,yes,no,yes,no,no,2.0,yes,furnished
+3353000,2700.0,3.0,1.0,1.0,,no,no,no,no,0.0,no,furnished
+5250000,5300.0,4.0,2.0,1.0,yes,no,no,no,yes,0.0,yes,
+4235000,2787.0,3.0,1.0,,yes,no,yes,no,no,0.0,yes,furnished
+4690000,6000.0,2.0,1.0,1.0,yes,no,yes,no,yes,1.0,no,furnished
+7245000,9000.0,4.0,2.0,4.0,yes,yes,no,no,,1.0,yes,furnished
+3150000,9000.0,3.0,1.0,2.0,,no,no,,,2.0,no,semi-furnished
+4760000,9166.0,2.0,1.0,1.0,yes,no,yes,no,yes,2.0,no,semi-furnished
+8575000,8800.0,3.0,2.0,2.0,yes,no,no,no,yes,2.0,,furnished
+8960000,8500.0,3.0,2.0,4.0,yes,no,no,no,yes,2.0,no,furnished
+4340000,4075.0,3.0,1.0,1.0,yes,yes,yes,no,no,2.0,no,semi-furnished
+6930000,13200.0,2.0,1.0,1.0,,no,yes,yes,no,1.0,no,furnished
+4900000,6720.0,3.0,1.0,1.0,yes,no,no,no,no,0.0,no,unfurnished
+2660000,3480.0,,1.0,1.0,,no,no,,,1.0,no,
+2590000,3600.0,2.0,2.0,2.0,yes,no,yes,no,no,,no,furnished
+2660000,2000.0,2.0,1.0,2.0,yes,,no,no,no,0.0,no,semi-furnished
+5040000,7600.0,4.0,1.0,2.0,yes,no,no,no,yes,2.0,no,furnished
+4200000,5850.0,2.0,1.0,1.0,yes,yes,yes,no,no,2.0,no,semi-furnished
+2590000,3600.0,2.0,,1.0,yes,no,no,no,no,0.0,no,unfurnished
+2852500,5200.0,4.0,1.0,3.0,yes,no,no,no,no,0.0,no,
+3780000,5830.0,2.0,1.0,1.0,yes,no,no,no,no,2.0,no,unfurnished
+6300000,6000.0,4.0,2.0,4.0,yes,no,no,no,no,1.0,no,
+5215000,4500.0,4.0,2.0,1.0,,,yes,no,yes,2.0,no,semi-furnished
+4543000,4990.0,,,2.0,yes,yes,yes,no,no,0.0,yes,furnished
+3360000,3185.0,2.0,,,yes,no,,no,no,2.0,no,furnished
+6405000,4800.0,3.0,2.0,4.0,yes,,no,no,yes,0.0,no,furnished
+8645000,4560.0,3.0,2.0,2.0,,yes,yes,no,yes,1.0,no,furnished
+4200000,3520.0,3.0,,2.0,yes,no,no,no,no,0.0,yes,semi-furnished
+4200000,5800.0,3.0,1.0,1.0,yes,no,no,yes,no,2.0,no,semi-furnished
+3087000,8100.0,2.0,1.0,1.0,yes,no,no,no,no,1.0,no,unfurnished
+3360000,3720.0,2.0,1.0,1.0,no,no,no,no,yes,0.0,no,unfurnished
+10850000,7500.0,3.0,3.0,1.0,yes,no,yes,no,yes,2.0,yes,semi-furnished
+6020000,6900.0,3.0,2.0,1.0,yes,yes,yes,no,no,0.0,yes,unfurnished
+7560000,6000.0,3.0,,3.0,yes,,no,no,yes,0.0,no,semi-furnished
+4795000,8100.0,4.0,1.0,4.0,yes,no,yes,no,yes,2.0,no,semi-furnished
+3703000,3120.0,3.0,,2.0,no,no,yes,yes,no,0.0,,semi-furnished
+3780000,,2.0,1.0,1.0,yes,no,no,no,no,1.0,no,furnished
+3850000,2176.0,2.0,1.0,2.0,yes,yes,no,no,no,0.0,yes,semi-furnished
+9100000,6600.0,4.0,2.0,2.0,yes,yes,yes,no,yes,1.0,yes,unfurnished
+7455000,4300.0,3.0,2.0,2.0,yes,no,yes,no,no,1.0,no,unfurnished
+5250000,8520.0,3.0,1.0,1.0,yes,no,no,no,yes,2.0,no,furnished
+3150000,3500.0,2.0,1.0,1.0,no,no,,no,no,0.0,no,semi-furnished
+12215000,7500.0,4.0,2.0,2.0,yes,no,yes,no,yes,3.0,yes,furnished
+4200000,4600.0,3.0,2.0,2.0,yes,no,no,no,yes,1.0,no,semi-furnished
+3990000,3960.0,,1.0,2.0,yes,no,no,no,no,0.0,no,furnished
+4753000,6440.0,2.0,1.0,1.0,yes,no,no,no,yes,3.0,,semi-furnished
+8463000,6000.0,3.0,2.0,4.0,yes,yes,yes,,yes,0.0,yes,semi-furnished
+4410000,3968.0,3.0,1.0,2.0,no,no,no,no,no,0.0,no,semi-furnished
+7420000,7440.0,3.0,2.0,4.0,yes,no,no,no,,1.0,yes,unfurnished
+4690000,9667.0,4.0,,2.0,yes,yes,yes,no,no,1.0,no,semi-furnished
+7980000,9000.0,4.0,2.0,4.0,yes,no,,no,,2.0,no,furnished
+5495000,2817.0,4.0,,2.0,no,yes,yes,no,no,1.0,no,
+4620000,,3.0,1.0,2.0,,no,yes,no,no,0.0,no,semi-furnished
+6650000,,3.0,2.0,3.0,yes,no,no,no,yes,0.0,yes,furnished
+5250000,9800.0,4.0,,2.0,yes,yes,no,no,no,,no,
+3115000,3000.0,3.0,1.0,1.0,no,no,no,no,yes,0.0,no,unfurnished
+2730000,6800.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,unfurnished
+5005000,8150.0,3.0,2.0,1.0,yes,yes,yes,,no,,no,semi-furnished
+3080000,2160.0,3.0,1.0,2.0,no,no,yes,no,no,0.0,no,semi-furnished
+6895000,7700.0,3.0,2.0,1.0,yes,no,no,no,no,2.0,no,unfurnished
+4200000,,4.0,3.0,2.0,no,no,no,no,,0.0,no,semi-furnished
+5250000,,4.0,,2.0,yes,no,yes,no,yes,0.0,no,furnished
+2660000,3630.0,3.0,3.0,2.0,no,yes,no,no,no,0.0,no,unfurnished
+3010000,,3.0,1.0,1.0,no,no,no,no,no,0.0,no,
+5033000,4800.0,2.0,,1.0,yes,yes,yes,no,no,0.0,no,semi-furnished
+5565000,5400.0,5.0,1.0,2.0,yes,yes,yes,,yes,0.0,yes,furnished
+4098500,,3.0,,1.0,yes,no,yes,no,yes,0.0,yes,furnished
+4060000,4340.0,3.0,1.0,1.0,yes,no,no,no,no,0.0,no,semi-furnished
+3150000,3986.0,2.0,2.0,,no,yes,yes,no,,1.0,no,
+4193000,8250.0,3.0,1.0,,yes,no,yes,no,no,3.0,no,semi-furnished
+6195000,6350.0,3.0,2.0,3.0,,yes,no,no,yes,0.0,no,furnished
+3773000,6930.0,4.0,1.0,2.0,no,no,no,no,no,1.0,no,
+6650000,4040.0,3.0,1.0,2.0,yes,no,yes,yes,,,no,furnished
+4543000,4990.0,,,2.0,yes,yes,yes,no,no,0.0,yes,furnished
+2800000,3960.0,,1.0,1.0,yes,no,no,no,no,0.0,no,furnished
+5950000,7020.0,3.0,1.0,1.0,yes,no,yes,no,yes,2.0,yes,semi-furnished
+3780000,2856.0,,1.0,3.0,,no,no,no,no,0.0,yes,furnished
+3640000,3000.0,2.0,1.0,,yes,,no,no,yes,0.0,no,furnished
+3220000,4320.0,3.0,1.0,1.0,no,no,no,no,no,1.0,no,unfurnished
+2660000,,2.0,1.0,1.0,,no,no,no,no,0.0,,unfurnished
+4025000,3630.0,3.0,2.0,2.0,yes,no,no,yes,no,2.0,no,semi-furnished
+4123000,,,1.0,1.0,yes,no,yes,no,no,1.0,no,semi-furnished
+3675000,,2.0,1.0,1.0,,no,no,no,no,0.0,no,furnished
+2940000,3660.0,4.0,1.0,2.0,no,no,no,no,no,0.0,no,unfurnished
+2940000,2700.0,2.0,1.0,1.0,no,no,no,no,no,0.0,no,furnished
+8043000,7482.0,3.0,2.0,3.0,yes,,no,yes,no,1.0,yes,furnished
+5740000,6360.0,3.0,1.0,1.0,yes,yes,,no,yes,2.0,yes,
+4515000,3520.0,2.0,1.0,2.0,yes,no,no,no,no,0.0,yes,furnished
+2604000,2910.0,2.0,1.0,1.0,no,no,no,no,no,0.0,no,unfurnished
+3773000,,,2.0,1.0,no,no,,no,yes,1.0,no,furnished
+7210000,6000.0,3.0,2.0,4.0,yes,yes,no,,yes,1.0,no,furnished
+6090000,8372.0,3.0,,,yes,no,no,no,yes,,no,unfurnished
+3500000,3600.0,6.0,1.0,2.0,yes,no,no,no,no,1.0,no,unfurnished
+4025000,3460.0,3.0,2.0,1.0,yes,no,yes,no,yes,1.0,no,furnished
+4445000,3750.0,2.0,1.0,1.0,yes,yes,yes,no,no,0.0,no,semi-furnished
+3150000,6750.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,semi-furnished
+4200000,3640.0,3.0,2.0,2.0,yes,no,yes,,no,0.0,no,unfurnished
+5600000,5136.0,3.0,1.0,2.0,yes,yes,yes,no,yes,0.0,yes,unfurnished
+4403000,4880.0,3.0,1.0,,yes,no,no,no,no,2.0,yes,unfurnished
+2940000,4960.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,unfurnished
+7962500,6000.0,3.0,1.0,4.0,yes,yes,no,no,yes,2.0,no,unfurnished
+3500000,3480.0,3.0,1.0,1.0,no,no,no,,yes,,no,unfurnished
+4165000,4080.0,3.0,1.0,2.0,yes,no,no,no,no,2.0,no,semi-furnished
+4935000,5948.0,3.0,,2.0,yes,no,no,no,yes,0.0,no,semi-furnished
+3850000,3180.0,2.0,2.0,1.0,yes,,yes,no,,2.0,no,semi-furnished
+5600000,10500.0,2.0,1.0,1.0,yes,no,no,no,no,1.0,no,semi-furnished
+2835000,3300.0,,1.0,2.0,no,no,no,no,no,1.0,no,semi-furnished
+5600000,5500.0,3.0,2.0,2.0,,no,no,,,1.0,no,semi-furnished
+3570000,4500.0,4.0,2.0,,,no,yes,no,no,2.0,no,furnished
+4007500,3460.0,4.0,1.0,2.0,yes,no,no,no,yes,0.0,no,semi-furnished
+3570000,3150.0,3.0,1.0,2.0,,,yes,no,,,no,furnished
+5950000,7320.0,4.0,2.0,2.0,yes,no,no,no,no,0.0,no,furnished
+2660000,4000.0,3.0,1.0,1.0,yes,no,no,no,no,0.0,no,semi-furnished
+6300000,9000.0,3.0,1.0,1.0,yes,no,yes,no,no,1.0,yes,furnished
+5600000,4800.0,5.0,,3.0,no,no,yes,,,0.0,no,unfurnished
+4585000,4000.0,3.0,1.0,2.0,yes,no,,no,no,1.0,no,furnished
+2940000,3600.0,3.0,1.0,2.0,no,no,no,no,,,no,unfurnished
+6300000,6400.0,3.0,,1.0,yes,yes,yes,,yes,1.0,,semi-furnished
+4007500,4500.0,3.0,1.0,2.0,no,no,yes,no,yes,0.0,,
+2800000,2650.0,3.0,1.0,2.0,yes,,yes,no,no,1.0,,unfurnished
+4200000,4410.0,2.0,1.0,1.0,no,,no,no,no,1.0,no,unfurnished
+3255000,3930.0,2.0,1.0,1.0,no,,no,no,no,0.0,no,unfurnished
+5950000,6254.0,4.0,2.0,1.0,yes,no,yes,no,no,,yes,semi-furnished
+5145000,7980.0,3.0,,1.0,yes,no,no,no,no,1.0,yes,semi-furnished
+4900000,4120.0,2.0,1.0,1.0,yes,no,yes,no,no,1.0,no,semi-furnished
+4025000,5400.0,3.0,,1.0,yes,no,no,no,no,3.0,no,semi-furnished
+4550000,3520.0,3.0,1.0,1.0,yes,no,no,no,no,0.0,yes,semi-furnished
+3605000,4000.0,2.0,1.0,1.0,yes,no,no,,no,0.0,yes,semi-furnished
+3640000,,3.0,1.0,2.0,yes,no,yes,no,,0.0,no,semi-furnished
+3234000,3640.0,4.0,1.0,2.0,yes,no,,no,no,0.0,no,unfurnished
+3640000,,2.0,2.0,1.0,,no,yes,no,no,0.0,no,semi-furnished
+2800000,3960.0,,1.0,1.0,yes,no,no,no,no,0.0,no,furnished
+3773000,8250.0,3.0,1.0,1.0,yes,no,no,no,no,2.0,no,
+5943000,15600.0,3.0,1.0,1.0,yes,no,no,no,yes,2.0,no,
+3640000,,3.0,2.0,2.0,no,no,yes,no,no,0.0,,unfurnished
+4760000,6321.0,3.0,1.0,2.0,yes,no,yes,no,yes,1.0,no,furnished
+3850000,7152.0,3.0,1.0,2.0,yes,no,no,no,yes,0.0,no,furnished
+7350000,5150.0,3.0,2.0,4.0,yes,no,no,no,yes,2.0,no,semi-furnished
+4795000,7000.0,,1.0,2.0,yes,no,yes,no,no,0.0,no,unfurnished
+5873000,11460.0,3.0,1.0,3.0,yes,no,no,no,no,2.0,yes,semi-furnished
+2450000,3000.0,2.0,1.0,1.0,yes,no,no,no,no,1.0,no,unfurnished
+3710000,4040.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,semi-furnished
+3430000,3850.0,3.0,1.0,1.0,yes,no,no,no,,0.0,no,unfurnished
+3010000,,4.0,1.0,2.0,yes,no,no,no,no,3.0,no,
+3710000,4050.0,2.0,1.0,,yes,,no,no,no,0.0,no,furnished
+1750000,3620.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,unfurnished
+3675000,3630.0,2.0,1.0,1.0,yes,no,,no,yes,0.0,no,unfurnished
+4200000,4000.0,4.0,2.0,,no,no,no,no,no,0.0,no,semi-furnished
+6440000,5000.0,3.0,1.0,,yes,no,no,no,yes,0.0,no,semi-furnished
+3360000,,3.0,1.0,2.0,,no,yes,no,no,0.0,no,semi-furnished
+3220000,3120.0,3.0,1.0,2.0,no,no,no,no,no,0.0,no,furnished
+6083000,4300.0,6.0,,2.0,yes,,,no,no,0.0,no,furnished
+5215000,3180.0,3.0,2.0,2.0,yes,no,,no,no,2.0,no,semi-furnished
+2450000,3240.0,2.0,,1.0,no,yes,no,no,no,1.0,no,unfurnished
+3360000,3750.0,3.0,,1.0,yes,no,no,no,no,0.0,no,unfurnished
+3430000,2610.0,,,2.0,yes,no,yes,no,no,0.0,,unfurnished
+4095000,4040.0,,1.0,2.0,yes,no,no,,no,,no,semi-furnished
+5565000,4400.0,4.0,1.0,2.0,,no,no,no,yes,2.0,yes,semi-furnished
+3150000,3450.0,3.0,1.0,2.0,yes,no,yes,no,no,0.0,no,semi-furnished
+4620000,4160.0,3.0,1.0,1.0,,yes,,no,yes,0.0,no,unfurnished
+4165000,4840.0,3.0,1.0,2.0,yes,no,no,no,no,1.0,no,semi-furnished
+3500000,2135.0,3.0,2.0,2.0,no,no,no,no,no,0.0,no,unfurnished
+5390000,6710.0,3.0,2.0,,yes,yes,yes,no,no,,yes,furnished
+4060000,4992.0,3.0,2.0,2.0,yes,no,no,no,no,2.0,,unfurnished
+5740000,5400.0,4.0,2.0,2.0,yes,no,no,no,yes,2.0,no,unfurnished
+4956000,2800.0,3.0,2.0,2.0,no,no,yes,no,yes,1.0,no,semi-furnished
+3290000,5880.0,3.0,1.0,1.0,yes,no,no,no,no,1.0,no,unfurnished
+4480000,4040.0,3.0,1.0,2.0,yes,no,no,no,no,1.0,no,
+4655000,3745.0,3.0,1.0,2.0,yes,no,yes,no,no,,no,furnished
+6020000,8000.0,3.0,1.0,1.0,,yes,yes,no,yes,2.0,,semi-furnished
+5950000,6540.0,3.0,1.0,1.0,yes,yes,yes,no,no,2.0,yes,furnished
+3290000,,3.0,1.0,2.0,yes,,yes,,no,0.0,yes,furnished
+3640000,4130.0,3.0,2.0,,yes,no,no,no,no,2.0,no,semi-furnished
+3570000,4500.0,2.0,1.0,1.0,no,no,,no,no,0.0,no,furnished
+4760000,10240.0,2.0,1.0,1.0,yes,no,no,no,yes,2.0,yes,unfurnished
+2660000,2800.0,3.0,1.0,1.0,yes,no,no,no,no,0.0,no,unfurnished
+3360000,4960.0,4.0,1.0,3.0,no,no,,,no,,no,semi-furnished
+3836000,,3.0,1.0,2.0,yes,no,no,no,no,0.0,no,unfurnished
+5880000,6500.0,3.0,2.0,3.0,yes,no,no,no,yes,0.0,no,
+7350000,6000.0,3.0,1.0,2.0,yes,,no,no,yes,1.0,no,unfurnished
+4235000,,3.0,1.0,2.0,yes,yes,no,no,no,0.0,no,semi-furnished
+2275000,1836.0,,1.0,1.0,no,no,yes,no,no,0.0,no,semi-furnished
+7700000,6000.0,4.0,2.0,4.0,yes,no,,no,no,2.0,no,semi-furnished
+6125000,6420.0,3.0,1.0,3.0,yes,no,yes,no,no,0.0,yes,unfurnished
+3080000,3090.0,2.0,1.0,1.0,yes,yes,yes,no,no,0.0,no,
+3465000,,3.0,1.0,3.0,yes,no,no,no,no,0.0,,furnished
+5810000,4800.0,3.0,1.0,3.0,yes,,no,no,yes,0.0,no,unfurnished
+2380000,3264.0,2.0,1.0,1.0,yes,no,,no,no,0.0,no,unfurnished
+7560000,6000.0,4.0,2.0,4.0,,no,no,no,yes,1.0,no,furnished
+5250000,6540.0,4.0,2.0,2.0,,no,no,no,yes,0.0,no,semi-furnished
+6930000,8880.0,,2.0,2.0,yes,no,yes,no,yes,1.0,no,furnished
+4270000,4360.0,4.0,1.0,2.0,yes,no,no,no,no,0.0,no,furnished
+6510000,8250.0,3.0,2.0,3.0,yes,no,,no,yes,0.0,no,furnished
+4550000,3640.0,3.0,1.0,2.0,yes,no,no,,yes,0.0,no,furnished
+5110000,11410.0,2.0,1.0,2.0,yes,,no,no,,,yes,furnished
+2940000,3480.0,3.0,1.0,2.0,no,no,no,no,no,1.0,,semi-furnished
+5460000,3150.0,,2.0,,yes,,yes,no,,0.0,no,furnished
+9310000,6550.0,,2.0,2.0,yes,no,no,no,,1.0,,
+8080940,7000.0,3.0,2.0,4.0,yes,no,no,no,yes,2.0,no,furnished
+8400000,7950.0,5.0,2.0,2.0,yes,no,yes,yes,no,2.0,no,unfurnished
+5250000,5500.0,3.0,2.0,1.0,yes,no,yes,no,no,0.0,no,semi-furnished
+5600000,10500.0,4.0,2.0,2.0,yes,no,,no,no,1.0,,semi-furnished
+2695000,4000.0,2.0,1.0,,yes,no,no,no,no,0.0,no,unfurnished
+3353000,2700.0,3.0,1.0,1.0,,no,no,no,no,0.0,no,furnished
+1890000,3649.0,2.0,1.0,1.0,yes,,,no,no,0.0,no,
+4767000,3420.0,4.0,2.0,2.0,,no,no,no,no,0.0,no,semi-furnished
+2450000,3500.0,2.0,1.0,1.0,yes,yes,no,no,no,0.0,no,unfurnished
+6300000,4100.0,,2.0,3.0,yes,no,no,,,2.0,,semi-furnished
+7420000,6325.0,3.0,1.0,4.0,,,,no,,1.0,,unfurnished
+4585000,3840.0,3.0,1.0,2.0,yes,no,no,,no,1.0,yes,semi-furnished
+3045000,3800.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,unfurnished
+3780000,3600.0,2.0,1.0,1.0,yes,no,no,no,no,,no,semi-furnished
+1750000,3850.0,3.0,1.0,2.0,yes,no,no,no,no,0.0,,unfurnished
+5229000,7085.0,3.0,1.0,,yes,yes,yes,,no,2.0,yes,semi-furnished
+2870000,5400.0,4.0,1.0,2.0,yes,no,no,no,no,0.0,no,unfurnished
+7840000,6360.0,,2.0,4.0,yes,no,no,no,yes,0.0,yes,furnished
+2275000,,,1.0,1.0,,no,no,no,,,no,unfurnished
+1960000,3420.0,5.0,1.0,,no,no,no,no,no,0.0,no,unfurnished
+4900000,5800.0,2.0,1.0,1.0,yes,yes,yes,no,yes,0.0,no,semi-furnished
+3500000,3990.0,3.0,1.0,2.0,yes,,,no,no,0.0,no,semi-furnished
+4270000,2175.0,3.0,1.0,2.0,no,,yes,no,yes,0.0,no,unfurnished
+3745000,3480.0,2.0,1.0,1.0,yes,no,no,no,no,,yes,semi-furnished
+3500000,5900.0,2.0,1.0,1.0,yes,,no,no,no,1.0,no,furnished
+4480000,4510.0,4.0,1.0,2.0,yes,no,no,no,yes,2.0,no,semi-furnished
+4830000,6862.0,3.0,1.0,2.0,,no,,no,yes,,yes,furnished
+11410000,7420.0,4.0,1.0,2.0,yes,yes,yes,no,yes,2.0,no,furnished
+4480000,4000.0,3.0,1.0,2.0,yes,no,no,no,no,,no,furnished
+1890000,1700.0,3.0,1.0,2.0,yes,no,no,no,no,0.0,no,unfurnished
+3290000,2500.0,2.0,,1.0,no,no,no,no,yes,0.0,no,unfurnished
+6230000,,3.0,,1.0,yes,no,yes,no,yes,0.0,yes,unfurnished
+4690000,5170.0,3.0,1.0,4.0,yes,no,no,no,yes,0.0,no,semi-furnished
+2408000,3635.0,2.0,1.0,1.0,no,no,,no,no,0.0,no,unfurnished
+4893000,4995.0,4.0,2.0,1.0,yes,no,yes,no,no,0.0,no,semi-furnished
+3710000,3600.0,3.0,1.0,1.0,yes,no,no,no,no,1.0,no,unfurnished
+5250000,,3.0,1.0,1.0,yes,no,no,no,no,1.0,yes,semi-furnished
+6293000,,3.0,2.0,3.0,yes,no,no,no,yes,0.0,yes,unfurnished
+4200000,2747.0,4.0,2.0,2.0,no,no,,,no,,no,semi-furnished
+4830000,4160.0,3.0,1.0,3.0,yes,no,no,no,no,0.0,no,unfurnished
+7070000,8880.0,2.0,1.0,,,no,no,no,yes,1.0,no,semi-furnished
+3465000,5320.0,2.0,1.0,1.0,,no,no,no,no,1.0,yes,unfurnished
+7490000,6600.0,3.0,1.0,4.0,yes,no,,no,yes,3.0,yes,furnished
+8295000,,4.0,2.0,2.0,,no,no,no,yes,1.0,yes,furnished
+3395000,3640.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,furnished
+4403000,4920.0,3.0,1.0,2.0,yes,no,no,no,no,,no,semi-furnished
+3990000,6480.0,3.0,1.0,2.0,no,no,no,no,,1.0,no,semi-furnished
+4900000,4520.0,3.0,1.0,2.0,yes,no,,no,yes,0.0,no,semi-furnished
+5803000,7000.0,3.0,1.0,1.0,yes,no,yes,no,no,2.0,yes,semi-furnished
+8400000,8875.0,3.0,1.0,1.0,yes,no,,no,,1.0,no,semi-furnished
+2870000,,2.0,,1.0,yes,no,no,no,no,0.0,no,semi-furnished
+4690000,5400.0,2.0,1.0,2.0,yes,no,no,no,no,0.0,yes,semi-furnished
+4473000,3162.0,3.0,1.0,2.0,yes,no,no,no,yes,1.0,no,furnished
+3640000,2275.0,3.0,1.0,3.0,,no,no,yes,yes,0.0,yes,semi-furnished
+4200000,5040.0,3.0,1.0,2.0,yes,no,yes,no,yes,0.0,,unfurnished
+3360000,3500.0,4.0,1.0,2.0,yes,no,,no,yes,2.0,no,unfurnished
+5460000,6600.0,4.0,2.0,,yes,yes,yes,no,no,0.0,yes,semi-furnished
+3500000,3036.0,,1.0,2.0,yes,no,yes,no,no,0.0,no,semi-furnished
+2450000,4840.0,2.0,1.0,2.0,yes,no,no,no,no,0.0,no,unfurnished
+5740000,5000.0,3.0,1.0,3.0,yes,no,no,no,yes,0.0,no,
+7070000,6240.0,4.0,2.0,2.0,yes,no,no,no,yes,1.0,no,furnished
+3010000,3750.0,3.0,1.0,2.0,yes,no,no,no,no,0.0,no,unfurnished
+5775000,6000.0,3.0,2.0,4.0,yes,no,no,,yes,0.0,,unfurnished
+5873000,,3.0,1.0,3.0,yes,yes,no,no,yes,1.0,no,furnished
+10150000,,4.0,3.0,4.0,yes,no,no,no,yes,2.0,yes,semi-furnished
+9870000,8100.0,4.0,1.0,2.0,yes,yes,yes,no,yes,2.0,yes,furnished
+3990000,4100.0,4.0,,1.0,no,no,yes,no,no,0.0,no,unfurnished
+3850000,3850.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,semi-furnished
+7000000,11175.0,3.0,1.0,1.0,yes,no,yes,no,yes,1.0,yes,furnished
+4200000,,3.0,1.0,3.0,yes,no,no,no,no,0.0,no,semi-furnished
+9240000,7800.0,3.0,2.0,2.0,yes,,no,no,no,0.0,yes,semi-furnished
+5523000,6900.0,,1.0,1.0,yes,yes,yes,no,no,0.0,yes,semi-furnished
+7875000,6550.0,3.0,1.0,2.0,yes,no,yes,,yes,0.0,yes,furnished
+3633000,3520.0,3.0,1.0,1.0,yes,no,no,no,no,2.0,yes,unfurnished
+5110000,6100.0,3.0,1.0,1.0,yes,no,yes,no,yes,0.0,yes,semi-furnished
+2660000,2430.0,3.0,1.0,,no,no,no,no,no,0.0,no,unfurnished
+4830000,6040.0,3.0,1.0,1.0,yes,no,no,no,no,2.0,yes,semi-furnished
+3430000,3185.0,2.0,1.0,1.0,yes,no,no,no,no,2.0,no,
+4270000,6360.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,furnished
+7350000,6000.0,4.0,2.0,4.0,yes,yes,no,no,yes,1.0,no,furnished
+2345000,3640.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,unfurnished
+3920000,2145.0,,2.0,1.0,yes,no,yes,no,no,0.0,yes,unfurnished
+4620000,2870.0,2.0,1.0,2.0,yes,yes,yes,no,no,0.0,yes,semi-furnished
+4900000,3000.0,3.0,1.0,2.0,yes,,yes,no,yes,0.0,no,semi-furnished
+4893000,3420.0,4.0,,2.0,yes,no,yes,no,yes,2.0,no,semi-furnished
+4200000,2325.0,,1.0,2.0,no,no,no,no,no,0.0,no,semi-furnished
+1820000,3000.0,2.0,1.0,1.0,yes,,yes,no,,2.0,,unfurnished
+4515000,3450.0,3.0,1.0,,yes,no,yes,no,,1.0,no,semi-furnished
+2940000,,3.0,1.0,2.0,yes,no,yes,,no,1.0,no,unfurnished
+3080000,4960.0,2.0,1.0,1.0,yes,no,yes,no,yes,0.0,no,unfurnished
+3129000,5495.0,3.0,1.0,1.0,yes,no,yes,no,no,0.0,no,unfurnished
+4193000,8250.0,3.0,1.0,,yes,no,yes,no,no,3.0,no,semi-furnished
+4200000,4500.0,3.0,1.0,1.0,yes,no,yes,no,no,0.0,no,furnished
+3780000,3420.0,2.0,1.0,2.0,yes,no,no,yes,no,1.0,no,
+4375000,3900.0,3.0,1.0,2.0,yes,no,,no,no,0.0,no,unfurnished
+2940000,6615.0,3.0,1.0,2.0,yes,no,no,no,,0.0,no,semi-furnished
+3150000,3450.0,1.0,1.0,,yes,no,no,no,no,0.0,no,furnished
+4900000,4095.0,3.0,1.0,2.0,no,yes,yes,no,yes,0.0,no,semi-furnished
+5460000,6100.0,3.0,1.0,3.0,,yes,no,no,yes,0.0,yes,semi-furnished
+3500000,9500.0,3.0,1.0,2.0,yes,no,,,no,3.0,yes,unfurnished
+2940000,,3.0,1.0,2.0,yes,no,yes,,no,1.0,no,unfurnished
+6160000,4500.0,3.0,1.0,4.0,yes,no,no,no,yes,0.0,no,unfurnished
+3500000,4600.0,4.0,1.0,2.0,yes,no,no,no,no,0.0,no,semi-furnished
+12250000,8960.0,4.0,4.0,4.0,yes,,,no,yes,3.0,no,furnished
+2135000,3000.0,2.0,1.0,1.0,no,no,no,no,no,0.0,no,unfurnished
+6629000,6000.0,3.0,1.0,2.0,yes,no,no,yes,no,1.0,yes,
+4900000,,3.0,1.0,1.0,yes,no,no,no,yes,2.0,no,semi-furnished
+8120000,6840.0,5.0,1.0,2.0,yes,,yes,,yes,1.0,no,furnished
+2590000,4400.0,2.0,1.0,1.0,yes,,no,no,no,,no,
+3332000,2145.0,3.0,1.0,2.0,yes,no,yes,no,no,0.0,yes,
+3143000,4500.0,3.0,1.0,2.0,yes,no,no,no,yes,0.0,no,unfurnished
+3675000,3630.0,2.0,1.0,1.0,,no,yes,no,no,0.0,no,furnished
+6419000,6750.0,2.0,1.0,1.0,yes,yes,yes,no,no,2.0,yes,furnished
+3885000,3180.0,4.0,2.0,2.0,yes,no,no,no,no,0.0,no,furnished
+3850000,2015.0,3.0,,2.0,yes,no,yes,no,no,0.0,yes,semi-furnished
+4550000,3760.0,3.0,1.0,1.0,,no,,no,no,2.0,no,semi-furnished
+9240000,3500.0,4.0,2.0,2.0,yes,no,no,yes,no,2.0,no,furnished
+4095000,5600.0,2.0,1.0,1.0,yes,no,no,no,yes,0.0,no,semi-furnished
+3500000,4240.0,3.0,1.0,2.0,yes,no,no,no,,,no,
+4340000,3500.0,,1.0,2.0,yes,no,no,no,no,2.0,no,furnished
+5320000,7800.0,3.0,1.0,1.0,yes,no,yes,no,yes,2.0,yes,unfurnished
+5425000,6825.0,3.0,1.0,,yes,yes,yes,,yes,0.0,yes,semi-furnished
+2870000,3040.0,2.0,1.0,1.0,no,no,no,no,no,0.0,no,unfurnished
+3360000,3720.0,2.0,1.0,1.0,no,no,no,no,yes,0.0,no,unfurnished
+2653000,3185.0,,1.0,1.0,yes,no,no,no,yes,0.0,,unfurnished
+4550000,2550.0,3.0,1.0,2.0,yes,no,yes,no,no,0.0,no,furnished
+5040000,3540.0,2.0,1.0,1.0,no,yes,yes,no,no,,,
+2961000,3000.0,2.0,1.0,2.0,yes,no,no,no,no,0.0,no,semi-furnished
+2520000,2880.0,3.0,1.0,1.0,no,no,no,no,no,0.0,no,unfurnished
+7210000,,4.0,2.0,4.0,,yes,no,no,yes,1.0,no,semi-furnished
+2975000,4352.0,,1.0,2.0,no,no,,no,no,1.0,no,unfurnished
+4515000,9860.0,3.0,1.0,1.0,yes,,no,no,no,0.0,no,semi-furnished
+8680000,7155.0,3.0,2.0,1.0,yes,yes,yes,no,,2.0,no,unfurnished
+4095000,3680.0,3.0,2.0,2.0,yes,,no,no,no,0.0,no,semi-furnished
+3115000,3500.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,unfurnished
+5460000,6210.0,4.0,1.0,4.0,yes,yes,no,no,yes,,,
+4305000,4400.0,,1.0,1.0,yes,no,no,no,no,1.0,no,semi-furnished
+5040000,10700.0,3.0,1.0,,yes,yes,yes,no,,0.0,no,semi-furnished
+3570000,3640.0,2.0,1.0,1.0,yes,no,no,no,,0.0,no,unfurnished
+3430000,1950.0,3.0,2.0,2.0,yes,no,yes,no,no,0.0,yes,unfurnished
+2835000,2640.0,2.0,1.0,1.0,no,no,no,no,no,1.0,no,furnished
+3850000,4080.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,semi-furnished
+4165000,4046.0,3.0,1.0,2.0,yes,no,yes,no,no,1.0,no,semi-furnished
+5866000,4800.0,3.0,1.0,1.0,yes,yes,,,no,0.0,,unfurnished
+6265000,6000.0,4.0,1.0,3.0,,yes,yes,no,no,0.0,yes,unfurnished
+3640000,3180.0,3.0,1.0,2.0,no,no,yes,no,no,0.0,no,semi-furnished
+6475000,3960.0,3.0,1.0,1.0,yes,no,yes,no,no,2.0,no,semi-furnished
+3115000,,3.0,,2.0,yes,no,no,no,no,0.0,no,unfurnished
+3990000,4050.0,2.0,1.0,2.0,,yes,yes,no,no,,yes,unfurnished
+4865000,4350.0,2.0,1.0,1.0,yes,,yes,no,no,0.0,no,
+3010000,3090.0,3.0,1.0,2.0,no,no,no,no,no,0.0,no,semi-furnished
+5950000,7231.0,3.0,1.0,2.0,yes,yes,yes,no,yes,0.0,,semi-furnished
+8750000,4320.0,3.0,1.0,2.0,yes,no,,yes,,2.0,no,semi-furnished
+6755000,6000.0,,2.0,4.0,yes,,no,no,yes,0.0,no,unfurnished
+6160000,5450.0,4.0,2.0,1.0,yes,no,yes,no,yes,0.0,yes,semi-furnished
+4340000,4500.0,3.0,2.0,3.0,yes,no,no,,no,1.0,no,furnished
+3290000,4040.0,2.0,1.0,1.0,yes,no,no,no,no,0.0,no,unfurnished
+6195000,5500.0,3.0,2.0,4.0,yes,yes,no,no,yes,1.0,no,semi-furnished
